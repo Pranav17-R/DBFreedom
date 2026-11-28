@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <rect width="48" height="48" rx="12" fill="#0F172A"/>
+  <path d="M12 16C12 13.7909 17.3726 12 24 12C30.6274 12 36 13.7909 36 16M12 16V24C12 26.2091 17.3726 28 24 28C30.6274 28 36 26.2091 36 24V16M12 16C12 18.2091 17.3726 20 24 20C30.6274 20 36 18.2091 36 16M12 24V32C12 34.2091 17.3726 36 24 36C30.6274 36 36 34.2091 36 32V24" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 30L38 38M38 30L30 38" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 18V22M24 26V30" stroke="#818CF8" stroke-width="2" stroke-linecap="round"/>
+</svg>

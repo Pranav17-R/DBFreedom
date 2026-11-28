@@ -1,0 +1,28 @@
+export const sqliteRules = [
+  {
+    id: 'SQLITE_AUTOINCREMENT',
+    title: 'SQLite AUTOINCREMENT Constraint',
+    vendor: 'SQLite',
+    severity: 'Medium',
+    category: 'syntax',
+    confidence: 'High',
+    pattern: /\bAUTOINCREMENT\b/gi,
+    explanation: 'SQLite uses the single-word AUTOINCREMENT keyword exclusively on INTEGER PRIMARY KEY columns.',
+    targetRisk: 'PostgreSQL rejects AUTOINCREMENT (uses IDENTITY or SERIAL). MySQL uses AUTO_INCREMENT (with underscore).',
+    suggestedAlternative: 'Use GENERATED ALWAYS AS IDENTITY in PostgreSQL or AUTO_INCREMENT in MySQL.',
+    manualVerificationRequired: false,
+  },
+  {
+    id: 'SQLITE_PRAGMA',
+    title: 'PRAGMA Control Statements',
+    vendor: 'SQLite',
+    severity: 'High',
+    category: 'syntax',
+    confidence: 'High',
+    pattern: /\bPRAGMA\s+[a-zA-Z0-9_]+/gi,
+    explanation: 'PRAGMA statements are SQLite-specific administrative commands (e.g. foreign_keys = ON, journal_mode = WAL).',
+    targetRisk: 'PRAGMA is completely unsupported in PostgreSQL and MySQL.',
+    suggestedAlternative: 'Configure server parameters via postgresql.conf, my.cnf, or SET session variables.',
+    manualVerificationRequired: true,
+  },
+];

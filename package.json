@@ -1,0 +1,14 @@
+{
+  "name": "dbfreedom",
+  "version": "1.0.0",
+  "description": "DBFreedom - Database Vendor Lock-In Detection & Migration Assessment Toolkit",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "test": "npm run test --prefix server",
+    "build:client": "npm run build --prefix client"
+  },
+  "keywords": ["database", "vendor-lock-in", "sql-analyzer", "migration", "benchmark", "mern"],
+  "author": "DBFreedom Team",
+  "license": "MIT"
+}
