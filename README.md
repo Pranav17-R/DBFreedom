@@ -2,6 +2,12 @@
 
 DBFreedom is a full-stack MERN application that analyzes SQL scripts for database vendor lock-in risks, estimates migration complexity between database management systems (DBMSs), benchmarks database operations safely, and generates exportable audit reports.
 
+## Demo video
+
+[![Watch the 20-second demo](assets/demo-poster.jpg)](assets/demo.mp4)
+
+▶ [Watch the 20-second demo video](assets/demo.mp4) · Music: Happy Beats / Business Moves by ende.app (CC BY 4.0)
+
 ---
 
 ## 🛠 Technology Stack
